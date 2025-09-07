@@ -3,13 +3,12 @@ import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  // Paste your Firebase config object here from the console
-  apiKey: "AIzaSyAgKubC9jF4VQvCVFKApdIt1g54VD3ovms",
-  authDomain: "inventory-project-a820b.firebaseapp.com",
-  projectId: "inventory-project-a820b",
-  storageBucket: "inventory-project-a820b.firebasestorage.app",
-  messagingSenderId: "814424405700",
-  appId: "1:814424405700:web:d43d2eb8b6e2fdfeb0fb91"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
